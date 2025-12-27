@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply antialiased;
+}
+
+img {
+  max-width: 100%;
+}
+
+input, textarea, select {
+  @apply border border-gray-200 rounded-lg px-4 py-2.5 w-full;
+  @apply mb-3;
+  @apply text-sm text-gray-900;
+  @apply transition-all duration-200;
+  @apply bg-white;
+  @apply placeholder:text-gray-400;
+}
+
+input:hover, textarea:hover, select:hover {
+  @apply border-gray-300;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply outline-none ring-2 ring-gray-300 ring-offset-0 border-gray-400;
+  @apply shadow-sm;
+}
+
+h1 {
+  @apply text-gray-800 mb-6 text-3xl font-bold tracking-tight;
+}
+
+h2 {
+  @apply text-gray-800 mb-4 text-xl font-semibold;
+}
+
+label {
+  @apply text-gray-700 text-sm font-medium mb-1.5 block;
+}
+
+.btn-primary {
+  @apply bg-gray-600 text-white rounded-lg px-6 py-3 text-sm font-medium;
+  @apply hover:bg-gray-700 transition-all duration-200;
+  @apply shadow-sm hover:shadow-md;
+  @apply focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+  @apply active:scale-[0.98];
+}
+
+.btn-default {
+  @apply bg-gray-100 text-gray-700 rounded-lg px-4 py-2.5 text-sm font-medium;
+  @apply hover:bg-gray-200 transition-all duration-200;
+  @apply border border-gray-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-offset-2;
+  @apply active:scale-[0.98];
+}
+
+table.basic {
+  @apply w-full rounded-lg overflow-hidden;
+  @apply border border-gray-200;
+  @apply shadow-sm;
+  @apply min-w-full;
+}
+
+@media (max-width: 640px) {
+  table.basic {
+    @apply text-sm;
+  }
+  
+  table.basic thead tr td {
+    @apply px-2 py-2;
+  }
+  
+  table.basic tr td {
+    @apply px-2 py-2;
+  }
+}
+
+table.basic thead tr td {
+  @apply bg-gray-50 text-gray-700 font-semibold text-xs uppercase tracking-wider;
+  @apply px-4 py-3;
+  @apply border-b border-gray-200;
+}
+
+table.basic tr td {
+  @apply border-b border-gray-100 px-4 py-3;
+  @apply text-sm text-gray-700;
+}
+
+table.basic tbody tr {
+  @apply hover:bg-gray-50 transition-colors;
+}
+
+table.basic tbody tr:last-child td {
+  @apply border-b-0;
+}
+
+table.basic a {
+  @apply bg-gray-600 text-white text-sm py-2 px-4 rounded-lg inline-flex gap-1.5 items-center;
+  @apply hover:bg-gray-700 transition-all duration-200;
+  @apply shadow-sm hover:shadow;
+}
